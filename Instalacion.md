@@ -1,3 +1,6 @@
-[ir a home](home)Así se instala la página.....................
+Así se instala la página.....................
 
 ` sudo apt get` 
+
+
+[ir a home](home)
